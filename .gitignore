@@ -1,0 +1,6 @@
+build/
+Debug/
+Release/
+__pycache__/
+.venv/
+telemetry.csv
