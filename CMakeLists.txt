@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(bms_host_tests C)
+enable_testing()
+add_executable(test_model tests/test_model.c Core/Src/bms_model.c)
+target_include_directories(test_model PRIVATE Core/Inc)
+set_property(TARGET test_model PROPERTY C_STANDARD 99)
+add_test(NAME model COMMAND test_model)
